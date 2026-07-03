@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing retail sales performance for Zepto, covering revenue trends, product performance, city-wise distribution, discounts, and influencer impact on sales.
 
-![Dashboard Preview](dashboard_preview.png)
+
 
 ## 📊 Overview
 
